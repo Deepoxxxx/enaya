@@ -40,8 +40,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .topbar .l{display:flex;gap:18px;flex-wrap:wrap;opacity:.94}
 .topbar .l span{display:inline-flex;align-items:center;gap:6px}
 .topbar svg{width:14px;height:14px;flex:0 0 auto}
-.hdr{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
-.hdr .container{display:flex;align-items:center;gap:26px;min-height:72px}
+.hdr{background:#fff;border-bottom:2px solid var(--teal);position:sticky;top:0;z-index:40}
+.hdr .container{display:flex;align-items:center;gap:22px;min-height:70px}
 .logo{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .logo .mk{width:40px;height:40px;border-radius:10px;background:var(--navy);display:grid;place-items:center}
 .logo .mk svg{width:25px;height:25px}
@@ -52,6 +52,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .nav a:hover{color:var(--navy)}
 .nav a[aria-current="page"]{color:var(--navy);font-weight:700;border-bottom-color:var(--teal)}
 .hdr .act{margin-inline-start:auto;display:flex;gap:10px;align-items:center}
+.hdr-call{display:inline-flex;align-items:center;gap:8px;background:#EAF1FB;border:1px solid #D3E4F0;color:var(--navy);font-weight:700;font-size:15px;padding:9px 14px;border-radius:10px;text-decoration:none;white-space:nowrap}
+.hdr-call:hover{background:#DFEAF9;border-color:#BFD6EE}
+.hdr-call svg{width:17px;height:17px;flex:0 0 auto}
+.hdr-call span{direction:ltr;unicode-bidi:isolate;letter-spacing:.02em}
 .burger{display:none;margin-inline-start:auto;background:#fff;border:1px solid var(--line);border-radius:8px;padding:9px 11px;cursor:pointer}
 .burger svg{width:20px;height:20px;color:var(--navy)}
 @media (max-width:960px){
@@ -59,9 +63,17 @@ button,input,select,textarea{font:inherit;color:inherit}
   .nav.open{display:flex}
   .nav a{padding:11px 0;border-bottom:1px solid var(--line);border-inline-start:0}
   .nav a[aria-current="page"]{border-bottom-color:var(--line);color:var(--navy)}
-  .burger{display:inline-flex}
-  .hdr .act{display:none}
-  .hdr .container{position:relative;min-height:64px}
+  .burger{display:inline-flex;margin-inline-start:0;padding:8px 10px}
+  .hdr .act{display:flex;margin-inline-start:auto;gap:8px}
+  .hdr .act .btn--primary{display:none}
+  .hdr-call{font-size:13.5px;padding:8px 10px;gap:6px;border-radius:9px}
+  .hdr-call svg{width:15px;height:15px}
+  .hdr .container{position:relative;min-height:60px;gap:8px;padding-inline:14px}
+  .logo{gap:8px}
+  .logo .mk{width:34px;height:34px;border-radius:9px}
+  .logo .mk svg{width:21px;height:21px}
+  .logo .nm{font-size:20px}
+  .logo .lt{font-size:6.5px;letter-spacing:.16em}
 }
 
 /* ---------- hero ---------- */
