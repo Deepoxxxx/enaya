@@ -8,7 +8,7 @@
     phone: null,          // TODO: real hotline — leave null until the owner gives it
     whatsapp: null,       // TODO: real WhatsApp number
     email: null,          // TODO: real contact email
-    bookingWhatsapp: '',   // owner sets later, international form e.g. '201012345678'
+    bookingWhatsapp: '201008337284',   // owner sets later, international form e.g. '201012345678'
     bookingEmail: '',      // owner sets later, e.g. 'care@enaya.example'
     storageKey: 'enaya.bookings.v1',
     contactKey: 'enaya.messages.v1',
