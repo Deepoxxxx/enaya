@@ -295,3 +295,53 @@ button,input,select,textarea{font:inherit;color:inherit}
   .book .bb{padding:16px}
   .blk{padding:18px}
 }
+
+/* ---- touch + readability pass ---- */
+.field label{font-size:14px}
+.field input,.field select,.field textarea{font-size:16px}
+.consent{min-height:44px;display:flex;align-items:center;gap:10px;padding:4px 0}
+.consent input{width:22px;height:22px;margin-top:0;flex:0 0 auto}
+.burger{min-width:44px;min-height:44px;align-items:center;justify-content:center;padding:10px}
+.hdr-call{min-height:44px;padding-block:10px}
+.logo .lt{font-size:9px;letter-spacing:.18em}
+.pricebox .fine{font-size:13px;line-height:1.7}
+.tcard .note{font-size:13px}
+.hero .note{font-size:13px}
+.demo-note{font-size:13.5px;line-height:1.65}
+.prow b{font-size:14px}
+.prod .btn{min-height:44px;display:flex;align-items:center;justify-content:center}
+.ftr a{padding-block:7px}
+@media (max-width:960px){
+  .nav a{display:block;padding:14px 0;font-size:15px}
+  .ftr a{display:block;padding:10px 0}
+  .hdr-call{font-size:14px;padding:10px 12px}
+  .logo .lt{font-size:8.5px}
+  .burger{padding:11px}
+}
+
+/* ---- mobile header fit + tap areas ---- */
+.logo{min-height:44px}
+.consent label{flex:1;min-height:44px;display:flex;align-items:center}
+.consent input{width:26px;height:26px;font-size:16px}
+.crumb a{display:inline-block;padding:12px 5px}
+a.more{display:inline-block;padding:10px 0}
+a.pv{display:inline-block;padding:14px 0}
+.ftr a{padding-block:14px}
+@media (max-width:960px){
+  .hdr .container{gap:6px;padding-inline:10px}
+  .logo{gap:6px}
+  .logo .mk{width:32px;height:32px;border-radius:8px}
+  .logo .mk svg{width:20px;height:20px}
+  .logo .nm{font-size:19px}
+  .logo .lt{font-size:9px;letter-spacing:.1em}
+  .hdr-call{font-size:12.5px;padding:9px 8px;gap:5px;min-height:44px}
+  .hdr-call svg{width:14px;height:14px}
+  .burger{min-width:44px;min-height:44px;padding:10px}
+}
+@media (min-width:961px){.logo .lt{font-size:11px;letter-spacing:.16em}}
+
+.skip{padding:12px 10px;min-height:44px;display:inline-flex;align-items:center}
+
+.prow b a{display:inline-block;padding:14px 0}
+
+.blk a[href^="tel"]{display:inline-block;padding:12px 0}

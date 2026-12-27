@@ -9,7 +9,7 @@
     whatsapp: null,       // TODO: real WhatsApp number
     email: null,          // TODO: real contact email
     bookingWhatsapp: '201008337284',   // owner sets later, international form e.g. '201012345678'
-    bookingEmail: 'bookings@enaya.eg',      // owner sets later, e.g. 'care@enaya.example'
+    bookingEmail: '',      // owner sets later, e.g. 'care@enaya.example'
     storageKey: 'enaya.bookings.v1',
     contactKey: 'enaya.messages.v1',
     cartKey: 'enaya.cart.v1',
@@ -188,7 +188,7 @@
 
     var note = document.createElement('p');
     note.style.cssText = 'font-size:12px;color:var(--ink3);margin:2px 0 12px;line-height:1.6';
-    note.textContent = 'الطلب متحفظ على الجهاز ده بس. ابعتهولنا عشان نوصل لك ونأكد الميعاد.';
+    note.textContent = 'الطلب متحفظ على الجهاز ده بس. ابعتهولنا عشان نوصل لك ونأكد الميعاد. الإيميل النهائي بيتحدد قبل النشر.';
 
     var again = ok.querySelector('[data-again]');
     if (again) {

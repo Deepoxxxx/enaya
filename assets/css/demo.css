@@ -52,3 +52,16 @@ table.v td{padding:7px 4px;border-bottom:1px solid var(--line)}
 .links{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .links a{flex:1 1 46%;text-align:center;border:1px solid var(--line);border-radius:12px;padding:12px 8px;font-size:13.5px;font-weight:700;color:var(--navy);background:#fff}
 @media(min-width:700px){body{padding:18px 0}.shell{border-radius:18px;min-height:auto;box-shadow:0 12px 40px rgba(15,27,42,.10)}}
+
+/* ---- touch + readability pass ---- */
+.top .back{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.top .who{font-size:12px}
+.demo-flag{font-size:12.5px;line-height:1.5}
+.field label{font-size:14px}
+.field input,.field select,.field textarea{font-size:16px}
+.tabs a{min-height:44px;display:flex;align-items:center;justify-content:center}
+.row input[type=checkbox]{width:26px;height:26px;font-size:16px;flex:0 0 auto}
+label.row{min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.muted{font-size:13px}
+.btn{min-height:46px;display:flex;align-items:center;justify-content:center}
+.links a{min-height:48px;display:flex;align-items:center;justify-content:center}
